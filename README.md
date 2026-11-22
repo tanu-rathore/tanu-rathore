@@ -4,6 +4,7 @@
 
 I work on production-grade fullstack applications — microfrontend architecture, REST API integration, and performance-focused UI development.
 
+📄 [View my resume](https://drive.google.com/file/d/1LRNG3TbWeNwhm5Qm7ieFlNxonjrD7x10/view?usp=sharing)
 ---
 
 ## 💼 Experience
@@ -58,3 +59,4 @@ A fullstack performance monitoring tool that tracks bundle size, render time, Li
 
 - Email: tanu.rathore1402@gmail.com
 - LinkedIn: [linkedin.com/in/tanu-rathore](https://linkedin.com/in/tanu-rathore)
+- Resume: [Download PDF](https://drive.google.com/file/d/1LRNG3TbWeNwhm5Qm7ieFlNxonjrD7x10/view?usp=drive_link)
